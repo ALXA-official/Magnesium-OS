@@ -1,0 +1,21 @@
+# ISO images and disk images — never commit
+*.iso
+*.img
+*.qcow2
+*.vmdk
+*.vhd
+
+# live-build work directory (generated)
+live-build/
+build/live-build/work/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
