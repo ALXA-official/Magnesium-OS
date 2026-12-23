@@ -20,6 +20,16 @@ Each entry records what was decided, when, and why.
 5. **Wine64 only for v1.** Wine32 needs i386 multiarch (extra size
    and attack surface). Optional Wine32 may come in a later release.
 
+## 2026-12-23 — M1.2 build recipe
+
+- Build a console-only live ISO with `live-build`; no installer or desktop yet.
+- Target Debian 13 (Trixie), amd64, `minbase`, and disabled `Recommends`.
+- Use a hybrid BIOS/UEFI layout with `syslinux` and `grub-efi`; Secure Boot
+  remains `auto` so signed packages are used when available.
+- Keep generated files in the ignored `build/live-build/work/` directory.
+- The first real build and boot test must happen in a Debian 13 VM; M1.3
+  will automate the QEMU smoke test.
+
 ## Earlier decisions from the architecture review (2026-12-23)
 
 - Base: Debian 13 (Trixie), amd64, stock kernel. No custom kernel.

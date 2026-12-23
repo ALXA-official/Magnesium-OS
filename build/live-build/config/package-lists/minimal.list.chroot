@@ -1,0 +1,23 @@
+# Live boot and the initial console user.
+# These are listed explicitly because Recommends are disabled.
+live-boot
+live-boot-initramfs-tools
+live-config
+live-config-systemd
+live-tools
+user-setup
+sudo
+
+# Essential system services and networking.
+systemd
+systemd-sysv
+network-manager
+wpasupplicant
+iproute2
+ca-certificates
+
+# Firmware from Debian's non-free-firmware archive area.
+firmware-linux
+
+# The kernel is selected by auto/config as linux-image-amd64.
+# No desktop, browser, office suite, game, or media player is included.

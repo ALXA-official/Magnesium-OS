@@ -2,7 +2,9 @@
 
 **Date:** 2026-12-23
 **Base:** Debian 13 (Trixie), amd64
-**Status:** Review only — no implementation code yet, per the specification's §20 methodology.
+**Status:** Architecture review complete; M0/M1.1 scaffolding and the M1.2
+console ISO recipe are implemented. A real Debian 13 build and boot test are
+still pending. The original review was written before implementation began.
 **Repo state at review time:** empty except `LICENSE` (GPL-3.0).
 
 This document answers the eight questions in the specification's "FIRST TASK" section, and flags the technical issues found during review. Nothing here is final until confirmed — the next step (Milestone M1) starts only after this review is approved.
@@ -312,5 +314,6 @@ Order rationale: bootable system first (M1), then the visible desktop (M2–M3),
 
 *Update 2026-12-23: all five open decisions are confirmed — labwc Phase 1,
 Android deferred from v1, Noto Sans (OFL), ext4 default, Wine64-only.
-See `docs/DECISIONS.md`. M0/M1.1 scaffolding complete; M1.2 (live-build
-config) is next, pending review.*
+See `docs/DECISIONS.md`. M0/M1.1 scaffolding and the M1.2 console ISO recipe
+are complete. M1.2 still requires a real Debian 13 build and boot test;
+M1.3 will add the automated QEMU smoke test.*

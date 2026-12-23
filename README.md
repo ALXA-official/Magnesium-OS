@@ -18,8 +18,9 @@ for the full plan, dependency map, roadmap, and risk analysis.
 ## First milestone
 
 **M1 — a minimal, bootable Debian 13 live ISO** (console only), built with
-`live-build` and boot-tested in QEMU. No desktop, packaging, or setup code
-until the base boots reliably.
+`live-build` and boot-tested in QEMU. M1.2 now provides the build recipe and
+script; M1.3 will add the automated boot test. No desktop, packaging, or setup
+code until the base boots reliably.
 
 ## Layout
 

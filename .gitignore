@@ -6,8 +6,9 @@
 *.vhd
 
 # live-build work directory (generated)
-live-build/
-build/live-build/work/
+# Keep the source recipe in build/live-build/ tracked; ignore only work/.
+/live-build/
+/build/live-build/work/
 
 # Python
 __pycache__/

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Keep the wrapper simple: do not hide lb's exit status behind a pipeline.
+set -e
+
+lb build noauto "${@}"
