@@ -1,0 +1,31 @@
+#!/bin/sh
+# Magnesium OS live-build recipe.
+# build-iso.sh copies this directory into an ignored work directory.
+set -e
+
+lb config noauto \
+  --apt-recommends false \
+  --apt-indices false \
+  --architecture amd64 \
+  --archive-areas "main contrib non-free-firmware" \
+  --binary-image iso-hybrid \
+  --bootloaders "syslinux grub-efi" \
+  --bootappend-live "boot=live components quiet" \
+  --debian-installer none \
+  --debootstrap-options "--variant=minbase" \
+  --distribution trixie \
+  --firmware-chroot true \
+  --image-name magnesium \
+  --initramfs live-boot \
+  --initsystem systemd \
+  --iso-application "Magnesium OS" \
+  --iso-publisher "Magnesium OS" \
+  --iso-volume "MAGNESIUM" \
+  --linux-flavours amd64 \
+  --linux-packages linux-image \
+  --memtest none \
+  --source false \
+  --security true \
+  --uefi-secure-boot auto \
+  --updates true \
+  "${@}"

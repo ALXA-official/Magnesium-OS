@@ -1,0 +1,49 @@
+{
+  "name": "Vapor Glass",
+  "version": "0.1.0",
+  "description": "Single source of truth for Magnesium OS design tokens. CSS variables, the Plymouth theme, and icons are generated from this file.",
+  "colors": {
+    "void": "#090D20",
+    "nebula": "#171D38",
+    "ion": "#087FEA",
+    "cyan": "#00D9FF",
+    "plasma": "#9B5CFF",
+    "aurora": "#35E6B0",
+    "frost": "#F1F4FF",
+    "warning": "#FFB020",
+    "error": "#FF4D5E"
+  },
+  "colorNotes": {
+    "warning": "Amber — initial value, to be checked for contrast in M3.",
+    "error": "Red — initial value, to be checked for contrast in M3."
+  },
+  "typography": {
+    "fontFamily": "Noto Sans",
+    "fontLicense": "SIL Open Font License 1.1",
+    "sizesPx": {
+      "screenTitle": 30,
+      "windowTitle": 22,
+      "sectionHeading": 18,
+      "normalText": 15,
+      "secondaryText": 13,
+      "metadata": 11
+    }
+  },
+  "animationMs": {
+    "buttonPress": 100,
+    "focusHighlight": 120,
+    "dialogOpen": 160,
+    "panelTransition": 180,
+    "windowTransition": 200
+  },
+  "shape": {
+    "cornerRadiusPx": { "small": 8, "default": 12, "large": 16 },
+    "borderWidthPx": 1
+  },
+  "spacingPx": { "unit": 4, "small": 8, "default": 16, "large": 24 },
+  "accessibility": {
+    "reducedMotion": "All animations must be disableable and respect reduced-motion settings.",
+    "lowResourceMode": "Opaque surfaces, no blur, no animation. Must remain fully usable.",
+    "focusIndicator": "Cyan outline on focused controls."
+  }
+}
